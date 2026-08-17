@@ -1,0 +1,26 @@
+# ENTORNO VIRTUAL
+.venv/
+venv/
+
+
+# VARIABLES DE ENTORNO / SECRETOS
+.env  
+
+
+# ARCHIVOS GENERADOS POR PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# ARCHIVOS DEL EDITOR
+.vscode/
+
+
+# ARCHIVOS DEL SISTEMA OPERATIVO
+.DS_Store
+Thumbs.db
+
+# STREAMLIT > cuando publique FarmaIA > secretos locales
+.streamlit/secrets.toml
